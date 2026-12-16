@@ -1,6 +1,6 @@
 module github.com/duynhlab/user-service
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/duynhlab/pkg/authmw v0.38.0
