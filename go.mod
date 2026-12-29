@@ -10,7 +10,7 @@ require (
 	github.com/duynhlab/pkg/logger/slogx v0.4.0
 	github.com/duynhlab/pkg/migratex v0.39.0
 	github.com/duynhlab/pkg/obsx v0.49.0
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/joho/godotenv v1.5.1
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
